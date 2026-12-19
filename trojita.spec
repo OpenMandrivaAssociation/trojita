@@ -5,7 +5,7 @@
 
 Name:		trojita
 Version:	0.7.0.1
-Release:	%{?git:2.git%git.}1
+Release:	%{?git:2.git%git.}2
 Group:		Networking/Mail
 License:	GPLv2 or GPLv3
 Summary:	Qt IMAP e-mail client
